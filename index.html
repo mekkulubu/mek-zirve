@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://script.google.com https://script.googleusercontent.com; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Marmara Eczacılık Kulübü – Zirve Konferansı 2026</title>
+  <meta name="description" content="Marmara Eczacılık Kulübü Zirve Konferansı 2026. 05 Aralık 2026, İnal Aydınoğlu Kültür Merkezi. Hemen kayıt ol.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" aria-label="Zirve Konferansı ana sayfa">
+        <span class="brand__logo"><img src="assets/logo-mek.jpeg" alt="MEK logosu" width="44" height="44"></span>
+        <span class="brand__text">
+          <small>MARMARA ECZACILIK KULÜBÜ</small>
+          <strong>Zirve Konferansı</strong>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Ana menü">
+        <a href="#one-cikanlar">Öne Çıkanlar</a>
+        <a href="#konusmacilar">Konuşmacılar</a>
+        <a href="#program">Program</a>
+      </nav>
+      <a class="btn btn--gold btn--small" href="#kayit">Hemen Kaydol</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="pill">KAYITLAR AÇIK</span>
+          <h1>Marmara Eczacılık Kulübü <em>Zirve Konferansı</em></h1>
+          <p class="lead">Eczacılığın geleceğini şekillendiren isimlerle bir araya geliyoruz. Pek çok alanda kariyer yolculuğunuza ilham veren oturumlar ve daha fazlası.</p>
+          <div class="chips">
+            <div class="chip"><small>Tarih</small><strong data-bind="date">05/12/2026</strong></div>
+            <div class="chip"><small>Konum</small><strong data-bind="venue">İnal Aydınoğlu Kültür Merkezi</strong></div>
+          </div>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#kayit">Kayıt Ol →</a>
+            <a class="btn btn--ghost" href="#program">Programı İncele</a>
+          </div>
+        </div>
+
+        <aside class="countdown-card" aria-label="Geri sayım">
+          <div class="countdown-card__head"><span>ZİRVE '26</span><span id="session-count">6 OTURUM</span></div>
+          <p class="countdown-card__year">2026</p>
+          <p class="countdown-card__tag">Öğrenciden profesyonele: eczacılıkta bilim, inovasyon ve liderlik.</p>
+          <div class="countdown" id="countdown" role="timer" aria-live="off">
+            <div><strong id="cd-days">--</strong><small>GÜN</small></div>
+            <div><strong id="cd-hours">--</strong><small>SAAT</small></div>
+            <div><strong id="cd-mins">--</strong><small>DAKİKA</small></div>
+            <div><strong id="cd-secs">--</strong><small>SANİYE</small></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="one-cikanlar">
+      <div class="container">
+        <p class="eyebrow">ÖNE ÇIKANLAR</p>
+        <h2>Neden Zirve'de olmalısın?</h2>
+        <p class="muted">Akademi ve sektörün buluştuğu, öğrencilere özel tasarlanmış bir deneyim.</p>
+        <div class="cards cards--3">
+          <article class="card">
+            <span class="icon" aria-hidden="true">⚗</span>
+            <h3>Bilimsel Oturumlar</h3>
+            <p>Klinik eczacılık, farmakoloji ve ilaç geliştirmede güncel gelişmeler.</p>
+          </article>
+          <article class="card">
+            <span class="icon" aria-hidden="true">👥</span>
+            <h3>Networking</h3>
+            <p>Sektör profesyonelleri ve farklı üniversitelerden öğrencilerle tanışma.</p>
+          </article>
+          <article class="card">
+            <span class="icon" aria-hidden="true">🏅</span>
+            <h3>Katılım Sertifikası</h3>
+            <p>Tüm oturumlara katılan öğrencilere dijital katılım sertifikası.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="konusmacilar">
+      <div class="container">
+        <p class="eyebrow">KONUŞMACILAR</p>
+        <h2>Alanında öncü isimler</h2>
+        <div class="cards cards--3" id="speakers" aria-live="off"></div>
+        <noscript><p class="muted">Konuşmacı listesini görmek için JavaScript gerekir.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section" id="program">
+      <div class="container">
+        <p class="eyebrow">PROGRAM</p>
+        <h2>Tüm gün, dolu içerik</h2>
+        <div class="cards cards--2">
+          <div class="card">
+            <h3>Öğleden Önce</h3>
+            <ul class="schedule" id="schedule-morning"></ul>
+          </div>
+          <div class="card">
+            <h3>Öğleden Sonra</h3>
+            <ul class="schedule" id="schedule-afternoon"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kayit">
+      <div class="container register">
+        <div class="register__copy">
+          <h2>Yerini şimdi ayırt</h2>
+          <p class="muted">Kontenjan sınırlıdır. Formu doldurarak ön kaydını oluştur; katılım durumun değerlendirme sonrasında WhatsApp üzerinden bildirilecektir.</p>
+          <ul class="checks">
+            <li>Tüm oturumlara erişim</li>
+            <li>Dijital katılım sertifikası</li>
+            <li>Sektör profesyonelleriyle networking</li>
+          </ul>
+        </div>
+
+        <div class="card form-card">
+          <form id="register-form" novalidate autocomplete="on">
+            <h3>Kayıt Formu</h3>
+            <p class="req-note">* ile işaretli alanlar zorunludur.</p>
+
+            <div class="field">
+              <label for="f-name">İsim Soyisim *</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+              <p class="error" id="e-name" role="alert"></p>
+            </div>
+
+            <div class="row">
+              <div class="field">
+                <label for="f-university">Üniversite *</label>
+                <input id="f-university" name="university" type="text" maxlength="100" required>
+                <p class="error" id="e-university" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="f-department">Bölüm *</label>
+                <input id="f-department" name="department" type="text" maxlength="100" required>
+                <p class="error" id="e-department" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="field">
+                <label for="f-class">Sınıf *</label>
+                <select id="f-class" name="classLevel" required>
+                  <option value="">Seçiniz</option>
+                  <option>Hazırlık</option>
+                  <option>1. Sınıf</option>
+                  <option>2. Sınıf</option>
+                  <option>3. Sınıf</option>
+                  <option>4. Sınıf</option>
+                  <option>5. Sınıf</option>
+                  <option>Mezun</option>
+                  <option>Diğer</option>
+                </select>
+                <p class="error" id="e-classLevel" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Telefon Numarası *</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="05XX XXX XX XX" required>
+                <p class="error" id="e-phone" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-email">E-posta *</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+              <p class="error" id="e-email" role="alert"></p>
+            </div>
+
+            <!-- Bot tuzağı: gerçek kullanıcılar görmez, botlar doldurur. -->
+            <div class="hp" aria-hidden="true">
+              <label for="f-website">Web sitesi</label>
+              <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field field--check">
+              <input id="f-consent" name="consent" type="checkbox" required>
+              <label for="f-consent">Kişisel verilerimin etkinlik organizasyonu kapsamında işlenmesini kabul ediyorum.</label>
+              <p class="error" id="e-consent" role="alert"></p>
+            </div>
+
+            <button class="btn btn--gold btn--block" id="submit-btn" type="submit">Kayıt Ol</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="fineprint">Bilgileriniz yalnızca etkinlik iletişimi için kullanılacaktır.</p>
+          </form>
+
+          <div class="success" id="success" hidden>
+            <span class="icon" aria-hidden="true">✓</span>
+            <h3>Başvurun başarıyla alındı! 🎉</h3>
+            <p>Kongremize gösterdiğin ilgi için teşekkür ederiz. Başvurun değerlendirme sürecinin ardından katılım durumun hakkında WhatsApp üzerinden seninle iletişime geçilecektir.</p>
+            <p>Onay maili birkaç dakika içinde gelmezse <strong>gereksiz (spam) klasörünü</strong> kontrol et.</p>
+            <p>Görüşmek üzere! 💙</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2026 Marmara Eczacılık Kulübü · Zirve Konferansı</div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/validation.js"></script>
+  <script src="assets/submit.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
